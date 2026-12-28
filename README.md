@@ -1,4 +1,4 @@
-# Olist E-Commerce Analysis
+# Olist Brazilian E-Commerce Analysis
 
 Sales, delivery, payment and review analysis of the Brazilian e-commerce dataset by Olist.
 
