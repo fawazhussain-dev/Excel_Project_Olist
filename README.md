@@ -21,4 +21,4 @@ Excel, Power Query, Power Pivot, DAX
 - About 77% of reviews were rated Good.
 
 ## Dashboard
-![Dashboard](images/dashboard-01.png)
+![Dashboard](Images/Dashboard_01.png)
